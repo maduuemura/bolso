@@ -12,6 +12,7 @@ pause
 @REM git remote add origin https://github.com/maduuemura
 @REM git push -u origin main
 
-@REM git config --global user.email "rodrigonunespena@gmail.com"
-@REM   git config --global user.name "SageqDeusQuiser"
+@REM git config --global user.email "mariaeduuemura@gmail.com"
+@REM   git config --global user.name "maduuemura"
 @REM git pull origin main --allow-unrelated-histories 
+@REM aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdsefed
