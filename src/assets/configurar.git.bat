@@ -9,7 +9,7 @@ pause
 @REM git add .
 @REM git commit -m "primeiro commit"
 @REM git branch -M main
-@REM git remote add origin https://github.com/maduuemura
+@REM git remote add origin https://github.com/maduuemura/bolso.git
 @REM git push -u origin main
 
 @REM git config --global user.email "mariaeduuemura@gmail.com"
