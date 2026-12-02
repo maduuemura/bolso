@@ -15,4 +15,3 @@ pause
 @REM git config --global user.email "mariaeduuemura@gmail.com"
 @REM   git config --global user.name "maduuemura"
 @REM git pull origin main --allow-unrelated-histories 
-@REM aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdsefed
